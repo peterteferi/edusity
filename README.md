@@ -1,2 +1,2 @@
 # edusity
-web for education
+
